@@ -1,5 +1,5 @@
 from flask import Flask, request, jsonify
-from h import password_check
+from main import password_check
 app = Flask(__name__)
 
 @app.route("/check/<password>",methods=["GET"])
